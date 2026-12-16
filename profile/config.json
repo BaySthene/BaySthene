@@ -1,0 +1,75 @@
+{
+  "username": "BaySthene",
+  "name": "MUHAMMET",
+  "role": "Software engineer · building FinOpen, a company valuation platform",
+  "location": "Istanbul, Türkiye",
+  "avatar": {
+    "file": "avatar.jpg",
+    "grid": 40,
+    "shades": 7,
+    "background": {
+      "method": "blue-cast + texture",
+      "threshold": 60,
+      "textureWeight": 0.5
+    }
+  },
+  "about": [
+    { "message": "building FinOpen: company valuation SaaS for SMEs", "date": "today" },
+    { "message": "learning: iyzico payments on a .NET modular monolith", "date": "this week" },
+    { "message": "shipped: FinOpen landing, legal pages and SSO", "date": "last month" },
+    { "message": "started on GitHub", "date": "2022" }
+  ],
+  "stack": [
+    { "name": "C#", "icon": "line:csharp" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "ASP.NET Core", "icon": "line:web" },
+    { "name": "EF Core", "icon": "line:database" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "Vue", "icon": "vuedotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Prisma", "icon": "prisma" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Keycloak", "icon": "keycloak" },
+    { "name": "Swift", "icon": "swift" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "projects": [
+    {
+      "name": "FinOpen",
+      "url": "https://finopen.tr",
+      "description": "Company valuation platform for Turkish SMEs.",
+      "language": "C#",
+      "tags": ["saas", "valuation", "dotnet"]
+    },
+    {
+      "name": "m3e",
+      "url": "https://github.com/BaySthene/m3e",
+      "description": "Material 3 Expressive web components (contributor fork).",
+      "language": "TypeScript",
+      "tags": ["web-components", "material-design"]
+    },
+    {
+      "name": "sro-bot",
+      "url": "https://github.com/BaySthene/sro-bot",
+      "description": "Clientless bot telemetry core for Silkroad Online.",
+      "language": "C#",
+      "tags": ["dotnet", "telemetry"]
+    },
+    {
+      "name": "BaySthene-Blog",
+      "url": "https://github.com/BaySthene/BaySthene-Blog",
+      "description": "Personal blog.",
+      "language": "TypeScript",
+      "tags": ["blog"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "handle": "BaySthene", "url": "https://github.com/BaySthene", "icon": "github" },
+    { "label": "Instagram", "handle": "@baysthene", "url": "https://www.instagram.com/baysthene/", "icon": "instagram" },
+    { "label": "YouTube", "handle": "@baysthene", "url": "https://www.youtube.com/@baysthene", "icon": "youtube" }
+  ]
+}
