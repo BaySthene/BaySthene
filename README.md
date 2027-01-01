@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 144 commits, 8 pull requests, 1 issue, 4 stars, 18 public repositories"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 145 commits, 8 pull requests, 1 issue, 4 stars, 18 public repositories"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: TypeScript 59%, C# 10%, CSS 8%, PHP 6%, Other 17%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions: 7,214 in the last year; current streak 5 days (Dec 28, 2026 – Jan 1, 2027); longest streak 20 days (Jun 10 – Jun 29, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions: 7,229 in the last year; current streak 5 days (Dec 28, 2026 – Jan 1, 2027); longest streak 20 days (Jun 10 – Jun 29, 2026)"></picture>
 </p>
 
 <p align="center">
@@ -31,8 +31,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BaySthene/sro-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="sro-bot — Clientless bot telemetry core for Silkroad Online. (C#; dotnet, telemetry)"></picture></a>
-  <a href="https://github.com/BaySthene/BaySthene-Blog"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="BaySthene-Blog — Personal blog. (TypeScript; blog)"></picture></a>
+  <a href="https://github.com/BaySthene/BaySthene-Blog"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="BaySthene-Blog — Personal blog. (TypeScript; blog)"></picture></a>
 </p>
 
 <p align="center">
