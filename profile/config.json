@@ -53,13 +53,6 @@
       "tags": ["web-components", "material-design"]
     },
     {
-      "name": "sro-bot",
-      "url": "https://github.com/BaySthene/sro-bot",
-      "description": "Clientless bot telemetry core for Silkroad Online.",
-      "language": "C#",
-      "tags": ["dotnet", "telemetry"]
-    },
-    {
       "name": "BaySthene-Blog",
       "url": "https://github.com/BaySthene/BaySthene-Blog",
       "description": "Personal blog.",
